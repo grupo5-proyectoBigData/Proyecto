@@ -1,0 +1,31 @@
+2026-12-07 14:02:26,747 | INFO | Inicio del entrenamiento VGG16
+2026-12-07 14:02:26,747 | INFO | Identificador: 20261207_140226
+2026-12-07 14:02:26,747 | INFO | TensorFlow: 2.10.1
+2026-12-07 14:02:26,920 | INFO | GPU disponibles: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-07 14:02:26,920 | INFO | Épocas configuradas: 10
+2026-12-07 14:02:26,920 | INFO | Batch size: 8
+2026-12-07 14:02:26,920 | INFO | Clases: ['1. Enfeksiyonel', '2. Ekzama', '3. Akne', '4. Pigment', '5. Benign', '6. Malign']
+2026-12-07 14:02:45,997 | INFO | Creando modelo VGG16 desde ImageNet
+2026-12-07 14:07:49,832 | INFO | Fase: Head + Fine-tuning | Época 1 | Loss: 1.5187 | Accuracy: 0.5627 | Val Loss: 0.8491 | Val Accuracy: 0.6893 | Val Macro F1: 0.5935
+2026-12-07 14:07:49,998 | INFO | Nuevo mejor modelo. Val Macro F1: 0.5935
+2026-12-07 14:13:04,969 | INFO | Fase: Head + Fine-tuning | Época 2 | Loss: 1.1155 | Accuracy: 0.6108 | Val Loss: 0.8735 | Val Accuracy: 0.6923 | Val Macro F1: 0.5733
+2026-12-07 14:18:24,355 | INFO | Fase: Head + Fine-tuning | Época 3 | Loss: 1.1000 | Accuracy: 0.6189 | Val Loss: 0.8474 | Val Accuracy: 0.6986 | Val Macro F1: 0.5867
+2026-12-07 14:23:16,706 | INFO | Fase: Head + Fine-tuning | Época 4 | Loss: 0.9959 | Accuracy: 0.6345 | Val Loss: 0.7893 | Val Accuracy: 0.7054 | Val Macro F1: 0.5986
+2026-12-07 14:23:16,817 | INFO | Nuevo mejor modelo. Val Macro F1: 0.5986
+2026-12-07 14:28:07,945 | INFO | Fase: Head + Fine-tuning | Época 5 | Loss: 0.9717 | Accuracy: 0.6381 | Val Loss: 0.8096 | Val Accuracy: 0.6766 | Val Macro F1: 0.5691
+2026-12-07 14:34:00,154 | INFO | Fase: Head + Fine-tuning | Época 1 | Loss: 0.7530 | Accuracy: 0.7051 | Val Loss: 0.5491 | Val Accuracy: 0.7806 | Val Macro F1: 0.6498
+2026-12-07 14:34:00,358 | INFO | Nuevo mejor modelo. Val Macro F1: 0.6498
+2026-12-07 14:39:54,180 | INFO | Fase: Head + Fine-tuning | Época 2 | Loss: 0.5651 | Accuracy: 0.7846 | Val Loss: 0.4784 | Val Accuracy: 0.8090 | Val Macro F1: 0.6900
+2026-12-07 14:39:54,326 | INFO | Nuevo mejor modelo. Val Macro F1: 0.6900
+2026-12-07 14:45:27,976 | INFO | Fase: Head + Fine-tuning | Época 3 | Loss: 0.4411 | Accuracy: 0.8341 | Val Loss: 0.4757 | Val Accuracy: 0.8196 | Val Macro F1: 0.6993
+2026-12-07 14:45:28,202 | INFO | Nuevo mejor modelo. Val Macro F1: 0.6993
+2026-12-07 14:51:34,406 | INFO | Fase: Head + Fine-tuning | Época 4 | Loss: 0.3430 | Accuracy: 0.8713 | Val Loss: 0.4339 | Val Accuracy: 0.8391 | Val Macro F1: 0.7281
+2026-12-07 14:51:34,585 | INFO | Nuevo mejor modelo. Val Macro F1: 0.7281
+2026-12-07 14:57:11,609 | INFO | Fase: Head + Fine-tuning | Época 5 | Loss: 0.2737 | Accuracy: 0.9025 | Val Loss: 0.4585 | Val Accuracy: 0.8336 | Val Macro F1: 0.7175
+2026-12-07 14:57:33,615 | INFO | Métricas guardadas: ..\..\src\models\resultados\metrics_20261207_140226.json
+2026-12-07 14:57:33,615 | INFO | accuracy: 0.839134
+2026-12-07 14:57:33,615 | INFO | macro_f1: 0.728090
+2026-12-07 14:57:33,615 | INFO | balanced_accuracy: 0.731262
+2026-12-07 14:57:33,615 | INFO | recall_malign: 0.795869
+2026-12-07 14:57:34,260 | INFO | Versión guardada: ..\..\src\models\versiones\vgg16_20261207_140226.keras
+2026-12-07 14:57:34,260 | INFO | Modelo principal actualizado: ..\..\src\models\vgg16.keras
