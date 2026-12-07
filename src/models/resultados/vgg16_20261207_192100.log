@@ -1,0 +1,8 @@
+2026-12-07 19:21:00,464 | INFO | Inicio del entrenamiento VGG16
+2026-12-07 19:21:00,464 | INFO | Identificador: 20261207_192100
+2026-12-07 19:21:00,464 | INFO | TensorFlow: 2.10.1
+2026-12-07 19:21:00,528 | INFO | GPU disponibles: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-07 19:21:00,528 | INFO | Épocas configuradas: 10
+2026-12-07 19:21:00,528 | INFO | Batch size: 8
+2026-12-07 19:21:00,528 | INFO | Clases: ['1. Enfeksiyonel', '2. Ekzama', '3. Akne', '4. Pigment', '5. Benign', '6. Malign']
+2026-12-07 19:21:18,751 | INFO | Creando modelo VGG16 desde ImageNet
