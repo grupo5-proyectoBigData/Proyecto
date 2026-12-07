@@ -30,7 +30,7 @@ repo/
 ├── tests/
 ├── README.md
 └── requirements.txt
-```text
+```
 
 ## Ejecución del backend (API VGG16)
 ### 1. Descripción
