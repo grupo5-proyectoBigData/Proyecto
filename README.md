@@ -47,23 +47,36 @@ El sistema permite cargar una imagen y obtener la clase predicha, su nivel de co
 
 **EDA y Modelado:** 
     Necesitamos el dataset decargado de Kaggle. Los datos procesados se guardan en la carpeta data/processed. 
+    
     - *git clone --filter=blob:none --sparse https://github.com/grupo5-proyectoBigData/Proyecto.git Proyecto-Data*
+    
     - *cd Proyecto-Data*
+    
     - *git sparse-checkout set src/data environment docs data notebooks*
+    
     - *git lfs install*
+    
     - *git lfs pull --include="src/models/**"*
 
 **API** 
+
     - *git clone --filter=blob:none --sparse https://github.com/grupo5-proyectoBigData/Proyecto.git Proyecto-API*
+    
     - *cd Proyecto-API*
+    
     - *git sparse-checkout set src/frontend environment docs*
+    
     - *git lfs install*
+    
     - *git lfs pull --include="src/models/vgg16.keras"*
 
 
 **Aplicación web - Frontend**
+
     - *git clone --filter=blob:none --sparse --branch v1.0.0 https://github.com/grupo5-proyectoBigData/Proyecto.git Proyecto-Frontend*
+    
     - *cd Proyecto-Frontend*
+    
     - *git sparse-checkout set src/frontend environment docs*
 
 
