@@ -73,7 +73,7 @@ El sistema permite cargar una imagen y obtener la clase predicha, su nivel de co
 
 **Aplicación web - Frontend**
 
-    - *git clone --filter=blob:none --sparse --branch v1.0.0 https://github.com/grupo5-proyectoBigData/Proyecto.git Proyecto-Frontend*
+    - *git clone --filter=blob:none --sparse https://github.com/grupo5-proyectoBigData/Proyecto.git Proyecto-Frontend*
     
     - *cd Proyecto-Frontend*
     
