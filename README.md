@@ -127,4 +127,4 @@ python -m pytest -v
 ### 8. Lanzar aplicación de usuario (Frontend)
 Para lanzar la app, desde la carpeta raíz del repositorio descargado ejecutar:
 
-*python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000 --reload*
+*python -m streamlit run app.py*
