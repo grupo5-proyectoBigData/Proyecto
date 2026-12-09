@@ -335,14 +335,15 @@ macro_callback = ValidationMacroF1(
     phase="Head + Fine-tuning"
 )
 
+
 print(f"El mejor checkpoint se guardará en: {BEST_MODEL_PATH}")
 
-def make_callbacks(phase):
+def make_callbacks():
     macro_callback = ValidationMacroF1(
         dataset=val_ds,
         y_true=y_val,
         save_path=BEST_MODEL_PATH,
-        phase=phase
+        phase="Head Training"
     )
 
     return [
@@ -369,7 +370,7 @@ history_head = model.fit(
     validation_data=val_ds,
     epochs=HEAD_EPOCHS,
     class_weight=class_weights,
-    callbacks=make_callbacks("Head Training"),
+    callbacks=make_callbacks(),
 )
 
 model = keras.models.load_model(BEST_MODEL_PATH)
@@ -394,12 +395,13 @@ model.compile(
     metrics=["accuracy"],
 )
 
+macro_callback.phase = "Fine-tuning" # Para reflejarlo en el log de la fase de fine-tuning.
 history_fine = model.fit(
     train_ds,
     validation_data=val_ds,
     epochs=FINE_TUNE_EPOCHS,
     class_weight=class_weights,
-    callbacks=make_callbacks("Fine-tuning"),
+    callbacks=make_callbacks(),
 )
 
 print("Mejor macro F1 de ambas fases:", macro_callback.best)
